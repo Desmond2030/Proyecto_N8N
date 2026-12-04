@@ -1,0 +1,69 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: postgres
+    restart: always
+    env_file:
+      - .env.postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - ../PostgreSQL_Vol/postgresql-data:/var/lib/postgresql/data
+    networks:
+      - n8n_net
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\"" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:latest
+    container_name: redis
+    restart: always
+    ports:
+      - "6379:6379"
+    # Expand the password inside the container, from .env.redis.
+    command: [ "sh", "-c", "exec redis-server --requirepass \"$${REDIS_PASSWORD:?REDIS_PASSWORD is required}\"" ]
+    env_file:
+      - .env.redis
+    networks:
+      - n8n_net
+    healthcheck:
+      test: [ "CMD-SHELL", "REDISCLI_AUTH=\"$$REDIS_PASSWORD\" redis-cli -e ping | grep -qx PONG" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+
+  n8n:
+    image: n8nio/n8n:latest
+    container_name: n8n
+    restart: unless-stopped
+    ports:
+      - "5678:5678"
+    env_file:
+      - .env.n8n
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - n8n_net
+    volumes:
+      - ../N8N_Vol/n8n-data:/home/node/.n8n
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: cloudflared-tunnel
+    restart: unless-stopped
+    env_file:
+      - .env.cloudflare
+    command: tunnel --no-autoupdate run
+    networks:
+      - n8n_net
+
+networks:
+  n8n_net:
+    external: false

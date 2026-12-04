@@ -1,0 +1,13 @@
+**/Ignore
+**/Prueba N8N
+**/PostgreSQL
+**/Evolution API
+**/Imagenes
+
+# Credenciales y datos persistentes del servicio
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+/N8N_Vol/
+/PostgreSQL_Vol/
