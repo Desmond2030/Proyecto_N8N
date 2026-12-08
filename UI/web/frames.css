@@ -1,0 +1,269 @@
+@charset "UTF-8";
+/* Non-interactive rich peripheral ambient frames & per-theme transitions. */
+
+.ambient-frame {
+  position: fixed;
+  inset: 0;
+  z-index: 35;
+  pointer-events: none;
+  overflow: hidden;
+  user-select: none;
+}
+
+.ambient-svg {
+  position: absolute;
+  display: block;
+  pointer-events: none;
+}
+
+.ambient-rail {
+  top: 0;
+  bottom: 0;
+  height: 100%;
+  width: clamp(92px, 11vw, 174px);
+}
+
+.ambient-rail-left {
+  left: 0;
+}
+
+.ambient-rail-right {
+  right: 0;
+}
+
+.ambient-canopy {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: clamp(64px, 9.5vh, 118px);
+}
+
+.ambient-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+.ambient-svg .fe-piv {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.ambient-svg .fe-piv-bottom {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+}
+
+.ambient-svg .fe-piv-top {
+  transform-box: fill-box;
+  transform-origin: top center;
+}
+
+.ambient-svg .fe-draw {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ambient-sway {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: feSway 5.2s ease-in-out infinite alternate;
+}
+
+.ambient-sway-side-l {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: feSwaySide 5.6s ease-in-out infinite alternate;
+}
+
+.ambient-sway-side-r {
+  transform-box: fill-box;
+  transform-origin: right center;
+  animation: feSwaySideRev 5.8s ease-in-out infinite alternate;
+}
+
+.ambient-flame {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: feFlameFlicker 1.65s ease-in-out infinite alternate;
+}
+
+.ambient-flame-alt {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: feFlameFlicker 2.05s ease-in-out infinite alternate-reverse;
+}
+
+.ambient-rise {
+  animation: feRise 3.8s linear infinite;
+}
+
+.ambient-petal {
+  animation: fePetalDrift 6.4s ease-in-out infinite;
+}
+
+.ambient-float {
+  animation: feCloudFloat 6.2s ease-in-out infinite alternate;
+}
+
+.ambient-twinkle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: feTwinkle 2.2s ease-in-out infinite alternate;
+}
+
+.ambient-twinkle-alt {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: feTwinkle 2.9s ease-in-out infinite alternate-reverse;
+}
+
+.ambient-orbit {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: feOrbitSpin 14s linear infinite;
+}
+
+.ambient-volt {
+  animation: feVoltPulse 2.3s ease-in-out infinite alternate;
+}
+
+.ambient-pulse {
+  animation: feCircuitPulse 3s ease-in-out infinite;
+}
+
+@keyframes feSway {
+  0% { transform: rotate(-2.5deg) translateY(0); }
+  100% { transform: rotate(2.6deg) translateY(4px); }
+}
+
+@keyframes feSwaySide {
+  0% { transform: rotate(-2.2deg) translateX(0); }
+  100% { transform: rotate(2.6deg) translateX(5px); }
+}
+
+@keyframes feSwaySideRev {
+  0% { transform: rotate(2.2deg) translateX(0); }
+  100% { transform: rotate(-2.6deg) translateX(-5px); }
+}
+
+@keyframes feFlameFlicker {
+  0% { transform: scaleY(0.92) scaleX(0.96) skewX(-2deg); opacity: 0.82; }
+  50% { transform: scaleY(1.07) scaleX(1.03) skewX(2.5deg); opacity: 0.98; }
+  100% { transform: scaleY(0.96) scaleX(1.04) skewX(-1.5deg); opacity: 0.88; }
+}
+
+@keyframes feRise {
+  0% { transform: translateY(24px); opacity: 0; }
+  20% { opacity: 0.95; }
+  85% { opacity: 0.78; }
+  100% { transform: translateY(-110px); opacity: 0; }
+}
+
+@keyframes fePetalDrift {
+  0% { transform: translateY(-20px) translateX(0) rotate(0deg); opacity: 0; }
+  20% { opacity: 0.9; }
+  80% { opacity: 0.85; }
+  100% { transform: translateY(130px) translateX(14px) rotate(120deg); opacity: 0; }
+}
+
+@keyframes feCloudFloat {
+  0% { transform: translateY(0) translateX(0); opacity: 0.7; }
+  100% { transform: translateY(-8px) translateX(8px); opacity: 0.95; }
+}
+
+@keyframes feTwinkle {
+  0% { transform: scale(0.74) rotate(0deg); opacity: 0.52; }
+  100% { transform: scale(1.24) rotate(14deg); opacity: 1; }
+}
+
+@keyframes feOrbitSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes feVoltPulse {
+  0% { opacity: 0.58; filter: drop-shadow(0 0 4px rgba(250, 218, 66, 0.4)); }
+  100% { opacity: 1; filter: drop-shadow(0 0 11px rgba(250, 218, 66, 0.85)); }
+}
+
+@keyframes feCircuitPulse {
+  0%, 100% { opacity: 0.45; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(-48px); }
+}
+
+/* Per-theme transition overlay (450-650ms) */
+.theme-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  display: grid;
+  place-items: center;
+}
+
+.theme-transition.is-active {
+  visibility: visible;
+}
+
+.theme-transition svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.theme-transition .fe-trans-item {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.theme-transition .fe-trans-stroke {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Reduced motion pauses ambient animations cleanly */
+[data-reduced-motion="true"] .ambient-sway,
+[data-reduced-motion="true"] .ambient-sway-side-l,
+[data-reduced-motion="true"] .ambient-sway-side-r,
+[data-reduced-motion="true"] .ambient-flame,
+[data-reduced-motion="true"] .ambient-flame-alt,
+[data-reduced-motion="true"] .ambient-rise,
+[data-reduced-motion="true"] .ambient-petal,
+[data-reduced-motion="true"] .ambient-float,
+[data-reduced-motion="true"] .ambient-twinkle,
+[data-reduced-motion="true"] .ambient-twinkle-alt,
+[data-reduced-motion="true"] .ambient-orbit,
+[data-reduced-motion="true"] .ambient-volt,
+[data-reduced-motion="true"] .ambient-pulse {
+  animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ambient-sway,
+  .ambient-sway-side-l,
+  .ambient-sway-side-r,
+  .ambient-flame,
+  .ambient-flame-alt,
+  .ambient-rise,
+  .ambient-petal,
+  .ambient-float,
+  .ambient-twinkle,
+  .ambient-twinkle-alt,
+  .ambient-orbit,
+  .ambient-volt,
+  .ambient-pulse {
+    animation: none !important;
+  }
+}
+
+@media (max-width: 680px) {
+  .ambient-frame {
+    opacity: 0.45;
+  }
+}

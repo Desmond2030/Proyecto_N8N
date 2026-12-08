@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-06",
+  "tool": "image-generator (built-in) / edición local del desarrollador",
+  "style": "Índigo Aizome y Plata Lunar",
+  "note": "Una referencia por concepto. Todos los conceptos neutrales web (inicio-neutral.png, chat-acceso.jfif, catalogo.jfif y detalle.jfif) reflejan la dirección Índigo Aizome y Plata Lunar (#0D1322, #172036, #F4F6FA, #8EB2E6, #DCE3F0) y la transición Umbral lunar / índigo. Figuras y precios son ilustrativos. No son recursos comerciales ni pruebas de implementación.",
+  "renders": [
+    {
+      "file": "inicio-neutral.png",
+      "dimensions": "1536x1024",
+      "tool": "image-generator (built-in)",
+      "style": "Índigo Aizome y Plata Lunar",
+      "status": "generated_reviewed",
+      "reference": "temas/01-glicinas.png",
+      "source_conversion": "1264x848 JPG -> 1536x1024 PNG (System.Drawing HighQualityBicubic)",
+      "known_detail": "En la miniatura Llegada el microtexto se lee ligeramente como 'Asistente P&E'; la implementación usará texto HTML real.",
+      "prompt": "Generate a 1536x1024 landscape UI concept board for F&E Anime Figures (\"inicio-neutral\") in a NEW VISUAL STYLE replacing the green/jade palette completely: New Style A — \"Índigo Aizome y Plata Lunar\" (Deep Japanese Indigo & Moonlight Silver). Background & surfaces: deep nocturnal Japanese aizome indigo (#0D1322) and midnight slate (#172036) with ZERO green or jade tint. Accents & buttons: cool moonlight silver-blue (#8EB2E6), platinum hairlines (#DCE3F0), and crisp pearl-ivory text (#F4F6FA). Reference structure and header from UI/web/conceptos/temas/01-glicinas.png. Exact header: red/copper \"F&E\" + italic condensed white \"ANIME FIGURES\" logo on left; \"Inicio\" (active with silver-blue underline), \"Categorías v\", \"Asistente\", \"Mi cuenta\", and \"Reducir movimiento\" toggle on top right. Neutral atmospheric hero background: subtle nocturnal indigo mist and distant moonlit mountain silhouettes, NO green/jade, NO wisteria/fire. Left hero: silver-diamond eyebrow \"TU COLECCIÓN EMPIEZA AQUÍ\", large condensed italic uppercase headline \"UN UNIVERSO DE FIGURAS\", silver-platinum accent line, pearl-ivory subtitle \"Explora tus historias favoritas en una colección curada.\", primary brushed silver-blue button \"Explorar categorías ->\" with dark navy text, secondary outlined platinum button \"Hablar con el asistente\". Right hero: platinum-framed showcase card with subtle Japanese wave/cloud corner linework displaying original unbranded collectible figurines on dark indigo plinths, plus \"Anterior\", \"Pausar\", \"Siguiente\", \"01 / 07\". Category shortcut strip: \"Demon Slayer · Digimon · Naruto · One Piece · Pokémon · Toy Story · Disney\" in indigo/silver styling. Bottom 28% storyboard strip: \"UMBRAL LUNAR · TRANSICIÓN NEUTRAL · 550 ms\" with 3 framed micro-screens (\"Salida\", \"Cruce\" with a clean glowing silver-blue crescent arc, \"Llegada\" to Asistente F&E in matching indigo/silver style). Clean Spanish text, no invented prices or stock."
+    },
+    {
+      "file": "chat-acceso.jfif",
+      "dimensions": "1376x768",
+      "style": "Índigo Aizome y Plata Lunar",
+      "status": "updated_by_developer",
+      "reference": "inicio-neutral.png",
+      "visual_summary": "Lámina actualizada por el desarrollador en Índigo Aizome y Plata Lunar con nubes japonesas y ondas Seigaiha en esquinas, chat de escritorio Asistente F&E (avatar de Demon Slayer, adjunto demon_slayer.jpg, controles Audio/Imagen/Video y borrador de solicitud) y panel móvil de acceso por correo/contraseña.",
+      "historical_prompt": "Use case: ui-mockup. Create one refined landscape 1536x1024 concept board for F&E Anime Figures, an anime collectibles shop. It illustrates the new authenticated customer assistant page and email/password login, NOT a deployed app. Style: polished modern editorial ecommerce, deep ink green #0C1713, dark jade surfaces #17251F, ivory text #F1EDDF, jade actions #A9D6BE, thin copper #C99869 details."
+    },
+    {
+      "file": "catalogo.jfif",
+      "dimensions": "2528x1686",
+      "style": "Índigo Aizome y Plata Lunar",
+      "status": "updated_by_developer",
+      "reference": "inicio-neutral.png",
+      "visual_summary": "Catálogo de escritorio actualizado por el desarrollador en paleta Índigo Aizome y Plata Lunar con seis sets ilustrativos de la tienda (Pequeños Pokémon, Cazadores de demonios, Pequeños alienigenas, Princesas de fantasía, Digi-Amigos en Preventa y Trío Pirata); precios y disponibilidad son solo ejemplos visuales.",
+      "historical_prompt": "Use case: ui-mockup. Input image 1 is a STYLE AND CHARACTER REFERENCE, not a screen to duplicate. Create a NEW high-fidelity Spanish-language screen design for FIGURAS / ANIME using the exact premium nocturnal collectible-gallery visual language in the reference: very dark forest ink #0C1713 backgrounds, gently lighter #17251F surfaces."
+    },
+    {
+      "file": "detalle.jfif",
+      "dimensions": "2528x1686",
+      "style": "Índigo Aizome y Plata Lunar",
+      "status": "updated_by_developer",
+      "reference": "inicio-neutral.png",
+      "visual_summary": "Ficha de producto actualizada por el desarrollador en paleta Índigo Aizome y Plata Lunar ('COLECCIÓN ÍNDIGO', 'Guerrero del Sol - Nika' con tres miniaturas de detalle y acceso 'Consultar al asistente'); precios y disponibilidad son ejemplos ilustrativos.",
+      "historical_prompt": "Use case: ui-mockup. Input image 1 is a STYLE AND CHARACTER REFERENCE, not a screen to duplicate. Create a NEW high-fidelity Spanish-language screen design for FIGURAS / ANIME using the exact premium nocturnal collectible-gallery visual language in the reference: very dark forest ink #0C1713 backgrounds, gently lighter #17251F surfaces."
+    }
+  ]
+}

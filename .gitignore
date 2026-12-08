@@ -3,6 +3,7 @@
 **/PostgreSQL
 **/Evolution API
 **/Imagenes
+**/Agent_workspace
 
 # Credenciales y datos persistentes del servicio
 **/.env
@@ -11,3 +12,11 @@
 !**/.env.*.example
 /N8N_Vol/
 /PostgreSQL_Vol/
+/UI/api/.env
+/UI/api/.data/
+/UI/web/assets/productos/*
+!/UI/web/assets/productos/.gitkeep
+**/__pycache__/
+*.pyc
+*.db
+**/UI/api/webhooks.json
