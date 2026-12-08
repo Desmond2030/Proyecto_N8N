@@ -1,0 +1,7 @@
+# Only dependencies are needed to build this development image.
+# Code and public assets arrive through the Compose bind mount.
+**
+!api/
+!api/requirements.txt
+!Dockerfile.web
+!.dockerignore

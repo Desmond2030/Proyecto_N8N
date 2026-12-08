@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-06",
+  "tool": "image_gen (built-in) / edición local del desarrollador",
+  "style": "Índigo Aizome y Plata Lunar",
+  "note": "Una referencia por concepto. inicio-detalle-chat.jfif fue actualizado por el desarrollador en Índigo Aizome y Plata Lunar con la franja UMBRAL ÍNDIGO. Figuras y texto son ilustrativos; no son recursos comerciales ni pruebas de implementación.",
+  "renders": [
+    {
+      "file": "inicio-detalle-chat.jfif",
+      "dimensions": "1312x816",
+      "style": "Índigo Aizome y Plata Lunar",
+      "status": "updated_by_developer",
+      "reference": "../../web/conceptos/chat-acceso.jfif",
+      "visual_summary": "Lámina móvil actualizada por el desarrollador en paleta Índigo Aizome y Plata Lunar (INICIO, DETALLE con Rengoku, ASISTENTE con adjuntos Audio/Imagen/Video y franja inferior UMBRAL ÍNDIGO: Entrada por capas · Scroll en ambos sentidos · Expansión y regreso).",
+      "historical_prompt": "Create ONE polished landscape 1536x1024 concept board for the Android Flet app F&E Anime Figures. Match the supplied reference style: near-black ink green, jade, ivory, delicate copper borders, graceful quiet Japanese garden details only at edges, clear professional Spanish UI."
+    }
+  ]
+}

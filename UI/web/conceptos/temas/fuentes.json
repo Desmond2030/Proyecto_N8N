@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-05",
+  "source": "Imagenes/Pagina",
+  "purpose": "Inventario de referencias para el plan; no cambia los assets de la web",
+  "files": [
+    {
+      "path": "Figuras/Figura_Luffy_Nika.png",
+      "bytes": 426152,
+      "width": 666,
+      "height": 372,
+      "sha256": "24d72c200c464c0f9f1b7019dd3bf060af4a84ec15d35d27ba8c63a94c073ac4"
+    },
+    {
+      "path": "Figuras/Figura_Rengoku.jfif",
+      "bytes": 1912039,
+      "width": 2776,
+      "height": 1536,
+      "sha256": "6fbc02019946ddd5712c9973ed8f5c5578ea5ef287dc897cbdce3f376f8be11e"
+    },
+    {
+      "path": "Figuras/Figuras_DemonSlayer.png",
+      "bytes": 405716,
+      "width": 665,
+      "height": 375,
+      "sha256": "149be5dfb8369a8e879b09e8a4e93c3682b7f76d2318660c85225344a7e10128"
+    },
+    {
+      "path": "Figuras/Figuras_Digimon_Adventures_digimon.png",
+      "bytes": 353687,
+      "width": 670,
+      "height": 378,
+      "sha256": "8b8af0990fe9c7d625850185c72bc019523e07a32915e53bca964fb45ea4cf3c"
+    },
+    {
+      "path": "Figuras/Figuras_Digimon_Adventures_protas.png",
+      "bytes": 417495,
+      "width": 668,
+      "height": 374,
+      "sha256": "c9c6f5b6b711cca5cb78c24fbf623c07e503189fcf81039b9e70010057bbe5e0"
+    },
+    {
+      "path": "Figuras/Figuras_Luffy_Ace_Sanji.png",
+      "bytes": 376245,
+      "width": 667,
+      "height": 371,
+      "sha256": "c79593f197e214c2c0dceed45fbaa3ce266f51d1d4cac92b1045a71dad00c72f"
+    },
+    {
+      "path": "Figuras/Figuras_Naruto.png",
+      "bytes": 355895,
+      "width": 665,
+      "height": 374,
+      "sha256": "9b303cb1953b085cbc6741de20e19c3ce4164aaadfc051038cc32680b4c92b20"
+    },
+    {
+      "path": "Figuras/Figuras_OnePiece.jfif",
+      "bytes": 2334079,
+      "width": 2752,
+      "height": 1536,
+      "sha256": "d436887db3460d5ae22a59aeb75c60ba9f884137dca3492fc7da13cc84c0d434"
+    },
+    {
+      "path": "Figuras/Figuras_Pokemon.png",
+      "bytes": 477352,
+      "width": 667,
+      "height": 373,
+      "sha256": "af23fc573557835ebf439ad96a6e9e8aa63a96f6f00d1d1670fcb408cfbbf6a8"
+    },
+    {
+      "path": "Figuras/Mini_figuritas_DemonSlayer.png",
+      "bytes": 413940,
+      "width": 667,
+      "height": 373,
+      "sha256": "024894ca7734b8bde4af9503fad780328c2e8a75b301833a7fe8e725619f59bc"
+    },
+    {
+      "path": "Figuras/Set_Marcianos_ToyStory.jfif",
+      "bytes": 2158292,
+      "width": 2752,
+      "height": 1536,
+      "sha256": "0979899ab522fd74b870be81203d3d0e361a19a0369c33d1de3018217e40bca5"
+    },
+    {
+      "path": "Figuras/Set_Princesas_Disney.png",
+      "bytes": 371438,
+      "width": 668,
+      "height": 369,
+      "sha256": "f1ea4eba234b6cac002747b329cddb839cccd9e66e143d7181710bc82eb65b5c"
+    },
+    {
+      "path": "Fondos/Fondo_DemonSlayer_1.jfif",
+      "bytes": 2057283,
+      "width": 2724,
+      "height": 1536,
+      "sha256": "0f6ff20a0f16c2af2337a4350043ee1f9a69c9ce75e6cb751ea64bda173fbf2d"
+    },
+    {
+      "path": "Fondos/Fondo_DemonSlayer_2.jfif",
+      "bytes": 1934892,
+      "width": 2776,
+      "height": 1536,
+      "sha256": "7b8b3b991432b9f90824459e3466f190fe9a123397f9c325fc2fd4876adfc604"
+    },
+    {
+      "path": "Fondos/Fondo_Digimon_1.jfif",
+      "bytes": 2357380,
+      "width": 2752,
+      "height": 1536,
+      "sha256": "5bec059dcb3a8857a8a50eb68ae2f4e0aeeefd632759fc3e45095b548dd71d03"
+    },
+    {
+      "path": "Fondos/Fondo_Digimon_2.jfif",
+      "bytes": 2274064,
+      "width": 2752,
+      "height": 1536,
+      "sha256": "cde861024eae90f4bf4d90a1dfefa7af94a0ae452ea3798b5b1b09a6d7305978"
+    },
+    {
+      "path": "Fondos/Fondo_Naruto.jfif",
+      "bytes": 2204898,
+      "width": 2732,
+      "height": 1536,
+      "sha256": "0e25f44d63d15e3a3360bfee09e40b491db5fa83a9ded3d74d5f23a7b3d0e77d"
+    },
+    {
+      "path": "Fondos/Fondo_OnePiece_1.jfif",
+      "bytes": 2205875,
+      "width": 2752,
+      "height": 1536,
+      "sha256": "8823b22ad41fd107fb9b85170f47c9db7b5d4fea009a24933b02a0427648cffc"
+    },
+    {
+      "path": "Fondos/Fondo_OnePiece_2.jfif",
+      "bytes": 2452396,
+      "width": 2762,
+      "height": 1536,
+      "sha256": "71054940e92cf3d37224504e260a1f06007bcfbe3e1f0665bff02a112fadd8da"
+    },
+    {
+      "path": "Fondos/Fondo_OnePiece_3.jfif",
+      "bytes": 2606371,
+      "width": 2752,
+      "height": 1536,
+      "sha256": "70a8c1469d01028adf16889c747fa3b2a66ebb1470402e1ea1f5e1c952058d07"
+    },
+    {
+      "path": "Fondos/Fondo_Pikachu.jfif",
+      "bytes": 2475953,
+      "width": 2746,
+      "height": 1536,
+      "sha256": "c52e1e4b1f38e7b5e6ac3479e2f779d8622d609942b33935cb956ed77798119b"
+    },
+    {
+      "path": "Logo/F&E_Logo.jpg",
+      "bytes": 11215,
+      "width": 150,
+      "height": 150,
+      "sha256": "e8c3436ede49ba5028683c87da43e33cab01206ce16a20e7ddd651516bd576f3"
+    },
+    {
+      "path": "Logo/F&E_Logo.png",
+      "bytes": 939600,
+      "width": 661,
+      "height": 661,
+      "sha256": "a9d4b40489c4260bb61ff3f64d42f78ee339f45c900fc895e18f92af2d937ff0"
+    }
+  ]
+}

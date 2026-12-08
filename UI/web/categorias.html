@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1322">
+  <meta name="description" content="Categorías temáticas de F&E Anime Figures con subtemáticas, marcos ambientales y transiciones.">
+  <title>Categorías — F&amp;E Anime Figures</title>
+  <link rel="icon" href="assets/Logo/F%26E_Logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="styles.css?v=20261207-fix3">
+  <link rel="stylesheet" href="frames.css?v=20261207-fix3">
+  <script defer src="vendor/anime-4.2.2.umd.min.js"></script>
+  <script defer src="catalog-data.js?v=20261207-fix3"></script>
+  <script defer src="frames.js?v=20261207-fix3"></script>
+  <script defer src="map-picker.js?v=20261207-fix3"></script>
+  <script defer src="categorias.js?v=20261207-fix3"></script>
+</head>
+<body>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="inicio">
+    <a class="wordmark" href="index.html" data-transition="neutral" aria-label="F&E Anime Figures, inicio">
+      <img class="brand-icon" src="assets/Logo/F%26E_Logo.png" alt="" width="661" height="661">
+      <span class="brand-name">F&amp;E <small>ANIME FIGURES</small></span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <a href="index.html" data-transition="neutral">Inicio</a>
+      <a href="categorias.html" aria-current="page">Categorías</a>
+      <a href="asistente.html" data-transition="neutral">Asistente</a>
+    </nav>
+    <div class="header-actions">
+      <button id="motion-toggle" class="header-motion-btn js-only" type="button" aria-pressed="false">Reducir movimiento</button>
+      <button class="icon-button menu-toggle js-only" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+        <svg class="icon"><use href="#icon-menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <nav class="sticky-subthemes" aria-label="Universos y subtemáticas">
+    <div class="pill-group" id="category-tabs"></div>
+    <div class="pill-group" id="subtheme-tabs"></div>
+  </nav>
+
+  <main id="contenido" tabindex="-1">
+    <section class="hero" aria-labelledby="theme-title">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img id="theme-bg-img" src="assets/fondos/Fondo_DemonSlayer_1.jfif" alt="">
+      </div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" id="theme-category-label">DEMON SLAYER</p>
+          <h1 id="theme-title">Bosque de glicinas</h1>
+          <div class="hero-accent-line" aria-hidden="true"></div>
+          <p class="hero-description" id="theme-description">Donde la serenidad del bosque de glicinas y la determinación cobran vida.</p>
+          <p class="sample-note" id="theme-frame-note"></p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#figuras-tema">Explorar figuras</a>
+            <a class="button button-outline" href="asistente.html" data-transition="neutral">Consultar al asistente</a>
+          </div>
+        </div>
+        <div class="hero-showcase-wrap">
+          <div class="hero-showcase">
+            <img id="theme-showcase-img" src="assets/Figuras_DemonSlayer.png" alt="">
+          </div>
+          <div class="hero-showcase-caption">
+            <div>
+              <p class="piece-family" id="theme-showcase-sub">SUBTEMÁTICA ACTIVA</p>
+              <strong id="theme-showcase-name">Tanjiro y Nezuko</strong>
+            </div>
+            <button type="button" class="text-button" id="theme-preview-btn">Ampliar pieza +</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap" id="figuras-tema" aria-labelledby="theme-pieces-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SELECCIÓN DEL UNIVERSO</p>
+          <h2 id="theme-pieces-title">Figuras de esta categoría</h2>
+        </div>
+        <p>Las tarjetas y el marco ambiental responden a la subtemática seleccionada sin superponer texto ni imágenes.</p>
+      </div>
+      <div class="pieces-grid" id="theme-pieces-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <span>F&amp;E Anime Figures — Páginas por categoría</span>
+      <a href="index.html" data-transition="neutral">Volver al inicio neutral</a>
+      <a href="asistente.html" data-transition="neutral">Ir al asistente</a>
+    </div>
+  </footer>
+
+  <dialog id="piece-dialog" aria-labelledby="preview-title" aria-describedby="preview-description">
+    <div class="piece-panel">
+      <button class="icon-button dialog-close" type="button" data-close aria-label="Cerrar vista previa">
+        <svg class="icon"><use href="#icon-close"/></svg>
+      </button>
+      <div class="preview-art">
+        <img id="preview-image" src="assets/Figuras_DemonSlayer.png" alt="">
+      </div>
+      <div class="preview-copy">
+        <p class="eyebrow" id="preview-family">DEMON SLAYER</p>
+        <h2 id="preview-title">Tanjiro y Nezuko</h2>
+        <p id="preview-stock" class="stock-badge is-pending">Existencias por confirmar</p>
+        <p id="preview-description"></p>
+        <p class="sample-note" id="preview-price-note">Precios e inventario actualizados · Confirmación electrónica por correo.</p>
+        <form class="order-box" id="order-box" novalidate>
+          <p class="field-label">Solicitar compra (confirmación por correo electrónico)</p>
+          <div class="order-stack-field" id="order-mode-wrap" hidden>
+            <span class="field-label">Modalidad de compra</span>
+            <div class="order-mode-group" role="group" aria-label="Modalidad de compra">
+              <button class="chip-button is-active" id="order-mode-individual" type="button" data-mode="individual" aria-pressed="true">Figura individual</button>
+              <button class="chip-button" id="order-mode-set" type="button" data-mode="set" aria-pressed="false">Set completo</button>
+            </div>
+            <p class="sample-note" id="order-mode-note"></p>
+          </div>
+          <div class="order-stack-field" id="order-qty-wrap">
+            <label class="field-label" for="order-qty">Unidades a comprar</label>
+            <input class="input-box" id="order-qty" type="number" min="1" max="50" step="1" value="1" aria-label="Unidades a comprar">
+            <div class="order-price-summary" id="order-price-summary" aria-live="polite"></div>
+          </div>
+          <div class="order-account-card" id="order-account-card" hidden>
+            <p class="field-label">Datos vinculados de tu cuenta</p>
+            <dl class="order-account-dl">
+              <div><dt>Nombre:</dt><dd id="order-acct-name"></dd></div>
+              <div><dt>Correo:</dt><dd id="order-acct-email"></dd></div>
+              <div><dt>Teléfono:</dt><dd id="order-acct-phone"></dd></div>
+            </dl>
+            <div class="order-stack-field" id="order-acct-phone-wrap" hidden>
+              <label class="field-label" for="order-acct-phone-input">Completa tu número de contacto para la entrega</label>
+              <input class="input-box" id="order-acct-phone-input" type="tel" maxlength="32" autocomplete="tel" placeholder="+506 8888-8888">
+            </div>
+          </div>
+          <div class="order-guest-fields" id="order-guest-fields">
+            <div class="order-stack-field">
+              <label class="field-label" for="order-name">Nombre del cliente</label>
+              <input class="input-box" id="order-name" type="text" maxlength="120" placeholder="Tu nombre completo" autocomplete="name" required>
+            </div>
+            <div class="order-stack-field">
+              <label class="field-label" for="order-email">Correo electrónico</label>
+              <input class="input-box" id="order-email" type="email" maxlength="160" placeholder="correo@ejemplo.com" autocomplete="email" required>
+            </div>
+            <div class="order-stack-field">
+              <label class="field-label" for="order-phone">Número de contacto</label>
+              <input class="input-box" id="order-phone" type="tel" maxlength="32" placeholder="+506 8888-8888" autocomplete="tel" required>
+            </div>
+          </div>
+          <div class="order-stack-field" id="order-map-wrap">
+            <span class="field-label">Coordenadas de entrega (toca o mueve el mapa)</span>
+            <div class="map-picker-host" id="order-map-host"></div>
+          </div>
+          <div class="order-stack-field">
+            <label class="field-label" for="order-address-details">Detalles de dirección (opcional)</label>
+            <textarea class="input-box" id="order-address-details" rows="2" maxlength="400" placeholder="Casa, apartamento, color de portón o referencias cercanas"></textarea>
+          </div>
+          <div class="order-stack-field">
+            <label class="field-label" for="order-notes">Notas adicionales del pedido (opcional)</label>
+            <input class="input-box" id="order-notes" type="text" maxlength="300" placeholder="Horario preferido o indicaciones extras">
+          </div>
+          <div class="hero-actions">
+            <button class="button button-primary" id="order-submit-btn" type="submit">Solicitar compra y ticket</button>
+            <a class="button button-outline" id="preview-assistant-link" href="asistente.html" data-transition="neutral">Consultar al asistente</a>
+            <button class="button button-outline" type="button" data-close>Seguir explorando</button>
+          </div>
+          <p id="order-feedback" class="auth-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript>
+    <p class="noscript-note">La selección dinámica de categorías, subtemáticas y marcos ambientales requiere JavaScript activo.</p>
+  </noscript>
+</body>
+</html>
